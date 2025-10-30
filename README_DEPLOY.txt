@@ -1,0 +1,1 @@
+# 빠른 배포 안내\n1) Render(Web Service): Root=server, Build=npm install, Start=npm start, FRONTEND_ORIGIN=*\n2) Netlify: Publish=frontend, BACKEND_URL=(Render API)\n3) Health: https://...onrender.com/api/health -> {"ok":true}\n
